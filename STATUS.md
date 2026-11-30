@@ -1,4 +1,4 @@
-# Noble Sin: live status (updated 17/11/2026)
+# Noble Sin: live status (updated 30/11/2026)
 
 Read with MANAGEMENT_BRIEF.md (strategy) and CLAUDE.md. This file is the quick handoff for a new session.
 
@@ -23,6 +23,7 @@ Read with MANAGEMENT_BRIEF.md (strategy) and CLAUDE.md. This file is the quick h
 - Atlante delle Guerre (46° Parallelo): Nikolai sent phone + availability 23 to 26/11 on 19/11; interview being arranged.
 
 ## Open threads (Nikolai decides; never confirm dates/meetings without his OK)
+- Zoobar Roma (Via Gen. Roberto Bencivenga 1, Montesacro, tel. +39 339 272 7995): gig 11/12/2026, confirmed by Nikolai. IG feed poster done: social/assets/live/zoobar_11-12-2026_ig.jpg (generator make_gig_poster.py, same folder). Missing: set time, ticket price; story 9:16 version not made yet. Verify address with venue (old Testaccio address still online).
 - IPPNW Austria (Dr Michael Schober, Anisa anisaozsatmaz@gmail.com): live slot at welcome party before IPPNW European Regional Meeting, Vienna, Feb 2027. Sent 08/11: yes in principle, need flights Rome to Vienna x5 covered, PA + drum kit + monitors; band rents guitars/bass in Vienna (Viennabackline), uses digital pedalboards straight to PA, NO amps needed; no fee; asked date, set length, 1 night accommodation. Awaiting reply.
 - IPPNW 18/11: office@ippnw.at says they cannot pay travel (volunteers; will tell us if they find a sponsor). Replied 18/11: stay in touch, please share Nebo. Then sent follow-up + tech rider: band looking at self-funding by train (est. ~€575–1,300 for 5 incl. Nightjet + hostel); asked exact date/time, set length, 1 night accommodation. Rider: PA + small mixer, drum kit, 1 vocal mic, 3 DI (2 guitars + bass via digital pedalboards, no amps), 2–4 monitors, stage power; band brings own guitars, bass, pedalboards. Awaiting reply.
 - Pax Christi Roma (Andrea): wants to meet, will propose times.

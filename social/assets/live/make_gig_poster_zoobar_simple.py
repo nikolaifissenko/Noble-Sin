@@ -25,6 +25,7 @@ c(y+80,'VENERDÌ 11 DICEMBRE 2026',F(46),8)
 d.line((W/2-40,y+170,W/2+40,y+170),fill=255,width=2)
 c(y+205,'ZOOBAR',F(64),14)
 c(y+300,'VIA GEN. ROBERTO BENCIVENGA 1  ·  MONTESACRO  ·  ROMA',F(26),4)
+c(y+365,'ORE 21:30',F(38),10)
 # soft glow under the type so it lifts off the camo
 glow=T.filter(ImageFilter.GaussianBlur(14)).point(lambda v:int(v*0.8))
 bg.paste(Image.new('RGB',(W,H),(255,236,200)),(0,0),glow)

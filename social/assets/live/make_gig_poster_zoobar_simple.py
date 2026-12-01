@@ -13,15 +13,19 @@ bg.paste(top,(0,0),m)
 d=ImageDraw.Draw(bg)
 lg=Image.open(R+'social/assets/logo/noblesin_nebo_industrial_vertical.png').convert('L')
 bb=lg.point(lambda v:255 if v>150 else 0).getbbox(); LM=lg.crop(bb).point(lambda v:min(255,max(0,(v-90)*2)))
-lw=620; L=LM.resize((lw,int(LM.height*lw/LM.width)),Image.LANCZOS)
-ly=330; bg.paste(Image.new('RGB',L.size,OFF),((W-lw)//2,ly),L)
-def c(y,t,f,tr):
+# darken the camo slightly so the type reads in the feed
+bg=Image.blend(bg,Image.new('RGB',(W,H),(0,0,0)),0.25); d=ImageDraw.Draw(bg)
+lw=640; L=LM.resize((lw,int(LM.height*lw/LM.width)),Image.LANCZOS)
+ly=200; bg.paste(Image.new('RGB',L.size,OFF),((W-lw)//2,ly),L)
+def c(y,t,f,tr,sw=1):
     w=sum(d.textlength(ch,font=f) for ch in t)+tr*(len(t)-1); x=(W-w)/2
-    for ch in t: d.text((x,y),ch,font=f,fill=OFF); x+=d.textlength(ch,font=f)+tr
-y=ly+L.height+150
-c(y,'LIVE',F(34),18)
-c(y+80,'VENERDÌ 11 DICEMBRE 2026',F(46),8)
-d.line((W/2-40,y+170,W/2+40,y+170),fill=OFF,width=2)
-c(y+205,'ZOOBAR',F(64),14)
-c(y+300,'VIA GEN. ROBERTO BENCIVENGA 1  ·  MONTESACRO  ·  ROMA',F(26),4)
+    for ch in t: d.text((x,y),ch,font=f,fill=OFF,stroke_width=sw,stroke_fill=OFF); x+=d.textlength(ch,font=f)+tr
+y=ly+L.height+110
+c(y,'LIVE',F(48),20)
+c(y+95,'VENERDÌ 11 DICEMBRE',F(72),6,2)
+c(y+185,'2026',F(56),10)
+d.line((W/2-50,y+290,W/2+50,y+290),fill=OFF,width=3)
+c(y+325,'ZOOBAR',F(124),14,2)
+c(y+490,'VIA GEN. ROBERTO BENCIVENGA 1',F(40),4)
+c(y+550,'MONTESACRO  ·  ROMA',F(40),6)
 bg.save(R+'social/assets/live/zoobar_11-12-2026_ig_simple.jpg',quality=95)

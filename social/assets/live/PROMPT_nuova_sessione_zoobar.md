@@ -1,3 +1,5 @@
+> **CHIUSO 01/12/2026.** Locandina finale: `zoobar_11-12-2026_ig_simple.jpg`, caption: `zoobar_caption.md`.
+
 # Prompt per nuova sessione: locandina Zoobar 11/12/2026
 
 Copia da qui in giù in una nuova sessione Claude sul repo Noble-Sin.

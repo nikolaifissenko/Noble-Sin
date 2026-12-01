@@ -4,8 +4,8 @@ from PIL import Image, ImageOps, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 R='/home/user/Noble-Sin/'; N=R+'social/assets/nebo/'; L=R+'social/assets/live/'
 W,H=1080,1350; OW=(240,236,228)
-src=R+'releases/nebo/artwork/NEBO_cover_HD_3000.jpg'
-im=ImageOps.fit(Image.open(src).convert('RGB'),(W,H),Image.LANCZOS,centering=(0.45,1.0))
+src=R+'press/photos/gazometro_2026-09-13/img_5870.jpg'  # photo: Leonardo Gentili
+im=ImageOps.fit(Image.open(src).convert('RGB'),(W,H),Image.LANCZOS,centering=(0.5,0.0))
 a=np.asarray(im).astype(float)/255
 lum=(a*[0.299,0.587,0.114]).sum(2,keepdims=True); a=lum+(a-lum)*1.15
 a=np.clip((a-0.5)*1.25+0.55,0,1); a+=(1-lum)**2*np.array([-0.01,0,0.02])+lum**2*np.array([0.02,0.008,-0.012])

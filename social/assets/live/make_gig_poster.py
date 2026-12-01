@@ -1,32 +1,36 @@
-# Noble Sin gig poster in the NEBO identity (dark damask bg, Cormorant light caps,
-# white logo, thin divider with dot). 1080x1350 IG feed.
+# Noble Sin gig poster, NEBO identity: full-bleed gazometro photo, Nebo grade
+# (as make_reel_cover.py), dark sky gradient, Cormorant light caps, white logo. 1080x1350.
 from PIL import Image, ImageOps, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 R='/home/user/Noble-Sin/'; N=R+'social/assets/nebo/'; L=R+'social/assets/live/'
-W,H=1080,1350; OW=(232,228,220); DIM=(170,165,156)
-# background: Nebo texture with top glow, logo area replaced by clean texture
-src=Image.open(N+'reel_cover_vertical_camo.jpg').convert('RGB')
-bg=Image.new('RGB',(W,H)); bg.paste(src.crop((0,0,W,620)),(0,0))
-bg.paste(src.crop((0,1100,W,1100+H-620)),(0,620))
-g=np.asarray(bg).astype(float); g[:680]=(g[:680]+g[:680,::-1])/2; seam=np.arange(560,680)  # soften seam
-for i,y in enumerate(seam): g[y]=g[y]*0.6+g[y-1]*0.4
-bg=Image.fromarray(g.astype('uint8'))
-d=ImageDraw.Draw(bg)
+W,H=1080,1350; OW=(240,236,228)
+src=R+'releases/nebo/artwork/NEBO_cover_HD_3000.jpg'
+im=ImageOps.fit(Image.open(src).convert('RGB'),(W,H),Image.LANCZOS,centering=(0.45,1.0))
+a=np.asarray(im).astype(float)/255
+lum=(a*[0.299,0.587,0.114]).sum(2,keepdims=True); a=lum+(a-lum)*0.8
+a=np.clip((a-0.5)*1.1+0.5,0,1); a+=(1-lum)**2*np.array([-0.01,0,0.02])+lum**2*np.array([0.02,0.008,-0.012])
+yy,xx=np.mgrid[0:H,0:W]; r=np.sqrt(((xx-W/2)/(W/2))**2+((yy-H/2)/(H/2))**2); a*=(1-0.25*np.clip(r-0.6,0,1))[...,None]
+a+=np.random.default_rng(7).normal(0,0.012,(H,W,1))
+im=Image.fromarray((np.clip(a,0,1)*255).astype('uint8'))
+ov=Image.new('L',(W,H),0); d=ImageDraw.Draw(ov)
+for y in range(H):
+    v=210*min(1,max(0,(780-y)/420)) + 200*min(1,max(0,(y-1150)/130))
+    d.line([(0,y),(W,y)],fill=int(min(v,215)))
+im.paste((8,10,16),(0,0),ov)
+txt=Image.new('L',(W,H),0); dt=ImageDraw.Draw(txt)
 CG=lambda n:ImageFont.truetype(N+'fonts/CG.ttf',n)
-def ct(t,y,f,fill=OW,tr=0):
-    w=sum(d.textlength(c,font=f) for c in t)+tr*(len(t)-1); x=(W-w)/2
-    for c in t: d.text((x,y),c,font=f,fill=fill); x+=d.textlength(c,font=f)+tr
-ct('LIVE',70,CG(96),tr=22)
-# framed photo, natural colour like the Nebo out-now cover
-ph=ImageOps.fit(Image.open(R+'releases/nebo/artwork/NEBO_cover_HD_3000.jpg').convert('RGB'),(620,620),Image.LANCZOS)
-x0=(W-620)//2; y0=215; bg.paste(ph,(x0,y0)); d.rectangle([x0-1,y0-1,x0+620,y0+620],outline=(90,86,80))
-# logo (white mark from official file)
+def ct(t,y,f,tr=0,fill=255):
+    w=sum(dt.textlength(c,font=f) for c in t)+tr*(len(t)-1); x=(W-w)/2
+    for c in t: dt.text((x,y),c,font=f,fill=fill); x+=dt.textlength(c,font=f)+tr
 lg=Image.open(R+'social/assets/logo/noblesin_nebo_industrial_vertical.png').convert('L')
 bb=lg.point(lambda v:255 if v>150 else 0).getbbox(); m=lg.crop(bb).point(lambda v:min(255,max(0,(v-90)*2)))
-lw=300; m=m.resize((lw,int(m.height*lw/m.width)),Image.LANCZOS); bg.paste(OW,((W-lw)//2,872),m)
-yd=872+m.height+40
-ct('ZOOBAR',yd,CG(52),tr=16)
-yl=yd+86; d.line([(W/2-200,yl),(W/2+200,yl)],fill=DIM,width=1); d.ellipse([W/2-4,yl-4,W/2+4,yl+4],fill=OW)
-ct('11 · 12 · 2026',yl+28,CG(40),tr=8)
-ct('VIA GEN. ROBERTO BENCIVENGA 1 · ROMA',yl+92,CG(24),DIM,5)
-bg.save(L+'zoobar_11-12-2026_ig.jpg',quality=94)
+lw=420; m=m.resize((lw,int(m.height*lw/m.width)),Image.LANCZOS); txt.paste(m,((W-lw)//2,70),m)
+y=70+m.height+50
+ct('LIVE',y,CG(44),24); y+=80
+ct('ZOOBAR',y,CG(112),10); y+=150
+dt.line([(W/2-190,y),(W/2+190,y)],fill=180,width=2); dt.ellipse([W/2-5,y-5,W/2+5,y+5],fill=255); y+=30
+ct('11 · 12 · 2026',y,CG(52),10)
+ct('VIA GEN. ROBERTO BENCIVENGA 1 · ROMA',1282,CG(26),5,215)
+im.paste((0,0,0),(0,0),txt.filter(ImageFilter.GaussianBlur(6)).point(lambda v:int(v*0.8)))
+im.paste(OW,(0,0),txt)
+im.save(L+'zoobar_11-12-2026_ig.jpg',quality=94)

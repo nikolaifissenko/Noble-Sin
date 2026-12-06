@@ -729,3 +729,10 @@ Follow-ups in-thread to every unanswered Queue 8 new pitch (17 to 22/11), in the
 Skipped (replied): Standing Together, Discours, ORANGE 94.0 (o94 replied ~28/11, unread by us). Older queues (1 to 7) already had one follow-up on 17 to 27/11: no third nudge.
 Festival pitches (booking/festivals_2027.md): Mengo, MI AMI, Linecheck, Festival Sabir, Music for Change, Arezzo Wave, Pohoda (michal@), Førdefestivalen, Live Peace.
 Unanswered replies waiting for Nikolai (not answered by Claude): office@o94.at, robertpally@bluewin.ch, ukrainianpeoplemagazine@gmail.com, info@senzatomica.it, office@ippnw.at (IPPNW thread), welcome@discours.io.
+
+### 8M (06/12, Nikolai: "find more contacts, you manage token use"): 13 new pitches. Day total 57 of 60.
+Method: scratchpad grab.sh on ~40 festival/venue contact pages, skipping every address already in the repo; hook from each homepage (2026 lineup or 2027 dates).
+Festivals 2027: Acieloaperto info@acieloaperto.it; AMA Music Festival info@amamusicfestival.com; Into The Great Wide Open info@intothegreatwideopen.nl; Left of the Dial info@leftofthedial.nl; OFF Festival muzyka@off-festival.pl; Rock for People booking@ameba.cz; Dour hello@dourfestival.eu; Cactusfestival info@cactusmusic.be; Haldern Pop info@haldern-pop.de.
+Rome venues: Monk info@monkroma.it; Largo info@largovenue.com; Alcazar music@alcazarlive.it.
+Peace: EMERGENCY Roma emergencypoint.roma@emergency.it (offered to play free at a Rome fundraiser/event).
+No usable email (JS or form sites): Alta Felicità, Radio Onda d'Urto festa, Lars Rock, Beaches Brew, Frequenze Disturbate, Locus, Traffic, Le Mura, Fanfulla, Forte Prenestino, Arena di Pace, INmusic, Orange Blossom Special, Appletree, Watt en Schlick, Lake, Exit, Wishlist, Defrag, Jailbreak, Sinister Noise, Home, Ypsigrock, Ortigia, Indiegeno, Paredes de Coura, Rock en Seine (only service addresses), Fusion (no booking address).

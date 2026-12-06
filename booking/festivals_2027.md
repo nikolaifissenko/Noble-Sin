@@ -19,17 +19,17 @@
 | 1MNEXT / Primo Maggio | Roma, 1 May | form, 1mnext@primomaggio.net | 2026 winner Bambina; 3 winners play the Concertone | Free |
 | Rondine YouTopic Fest | Rondine (AR), June | info@rondine.org | 2026 closing "Destinazione Pace… contro le guerre" with Jovanotti | 2027 = Rondine 30 years, "words for peace". Pitch with the Rondine press email (peace list) |
 | Festival della Pace Brescia | 13 to 29/11/2026 | urp@comune.brescia.it | 2026 theme "Democrazia, giustizia e futuro" | Pitch NOW for a 2026 slot |
-| Music for Change (Musica contro le mafie) | Calabria, spring | form; info@musicacontrolemafie.it | Social-theme contest | "Totalmente gratuito"; 2027 call ~early 2027 |
-| Arezzo Wave Band | Heats May, final Oct | form; info@arezzowave.com | 855 entries in 2026 | Half members Italian: 3 of 5 ok. Call ~Feb to Apr |
+| Music for Change (PITCHED 06/12) | Calabria, spring | form; info@musicacontrolemafie.it | Social-theme contest | "Totalmente gratuito"; 2027 call ~early 2027 |
+| Arezzo Wave Band (PITCHED 06/12) | Heats May, final Oct | form; info@arezzowave.com | 855 entries in 2026 | Half members Italian: 3 of 5 ok. Call ~Feb to Apr |
 | Rock Contest Controradio | Firenze, Oct to Dec | form; contest@controradio.it | 2026 jury: Roberta Sammarelli (Verdena) | Under 35 average; call ~Aug to Sep 2027 |
 | Ypsigrock "Avanti il Prossimo" | Castelbuono, Aug | contest; vikib@ypsigrock.it, gianfrx@ypsigrock.it | 2026: Dry Cleaning, Black Country New Road | Emerging acts only via contest (Apr to May) |
-| Mengo Music Fest | Arezzo, July | mengomusicfest@gmail.com | 40,000 people in 2026, emerging stage | "Vuoi suonare al Mengo?" |
+| Mengo Music Fest (PITCHED 06/12) | Arezzo, July | mengomusicfest@gmail.com | 40,000 people in 2026, emerging stage | "Vuoi suonare al Mengo?" |
 | Meeting del Mare | Marina di Camerota, late May | form; info@meetingdelmare.it | 30th ed. 2026: Giorgio Poi | Ages 15 to 35; call ~Jan to Apr |
-| MI AMI | Milano, May | info@mi-ami.it | 2026: Ministri, Cosmo | Pitch in winter |
-| Linecheck | Milano, Nov | festival@linecheck.it | Main Italian showcase | No artist call; pitch |
+| MI AMI (PITCHED 06/12) | Milano, May | info@mi-ami.it | 2026: Ministri, Cosmo | Pitch in winter |
+| Linecheck (PITCHED 06/12) | Milano, Nov | festival@linecheck.it | Main Italian showcase | No artist call; pitch |
 | IndieRocket | Pescara, Sept | info@indierocketfestival.it | Mouse on Mars 2024 | Leans electronic |
 | Siren Festival | Cagliari | siren@sirenfest.com | Stereolab 2025 | 2026 edition unconfirmed |
-| Festival Sabir (ARCI) | Palermo, Oct | info@festivalsabir.it | Migration/human rights festival | Proposals due ~July |
+| Festival Sabir (ARCI) (PITCHED 06/12) | Palermo, Oct | info@festivalsabir.it | Migration/human rights festival | Proposals due ~July |
 | LAZIOSound | Lazio | regional portal | 6th ed. 2026 | All members 14 to 35 AND resident in Lazio: check |
 
 ## Europe
@@ -37,7 +37,7 @@
 |---|---|---|---|
 | Waves Vienna | Oct | form (wavesvienna.com) | Free, pays €300; call ~Jan to May |
 | MaMA Paris | Oct | open call; contact@mama-event.com | 2027 call early 2027 |
-| Pohoda | Trenčín, 8 to 10/7/2027 | michal@pohodafestival.sk, monika@pohodafestival.sk | Kalush Orchestra played; direct pitch |
+| Pohoda (PITCHED 06/12) | Trenčín, 8 to 10/7/2027 | michal@pohodafestival.sk, monika@pohodafestival.sk | Kalush Orchestra played; direct pitch |
 | Westway LAB | Guimarães, Apr | open call westwaylab.com | 2027 call imminent; showcases paid €400 |
 | Fête de la Musique Berlin / Festa della Musica Roma | 21 June | free signup | Open participation |
 | Pop-Kultur Nachwuchs | Berlin, Aug | form | Development programme, call ~spring |
@@ -47,8 +47,8 @@
 ## Peace / human rights
 | Festival | Where/when | Apply | Notes |
 |---|---|---|---|
-| Førdefestivalen | Norway, early July | artistproposal@fordefestival.no | 2026 theme "PEACE!" |
-| Live Peace | Worldwide, 13 to 29 Sep (21/9 UN Peace Day) | contact@live-peace.com | We could host our own Live Peace gig in Rome |
+| Førdefestivalen (PITCHED 06/12) | Norway, early July | artistproposal@fordefestival.no | 2026 theme "PEACE!" |
+| Live Peace (PITCHED 06/12) | Worldwide, 13 to 29 Sep (21/9 UN Peace Day) | contact@live-peace.com | We could host our own Live Peace gig in Rome |
 | Augsburger Hohes Friedensfest | Aug | Friedensbüro (augsburg.de) | 2025 ran a "Friedens-Song" open call; check 2027 |
 | Voci per la Libertà / Premio Amnesty Emergenti | Rovigo, July | already contacted | Call ~Mar to Apr |
 

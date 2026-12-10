@@ -743,3 +743,12 @@ Venue: Hiroshima Mon Amour (Torino) hma@hiroshimamonamour.org. Peace: Rete Itali
 Auto-acks 06/12: Cactus, Førde, OFF (thanks for submission), ITGWO. Replies waiting for Nikolai: UJFP (contact@ujfp.org, 06/12), Robert Pally / TRACKS (07/12).
 Yield: ~22 usable of ~170 pages. Skipped: popfest (Austrian acts), m4music (Swiss), ArcTanGent/Tuska (genre), Taubertal (Emergenza), Les Ardentes (hip hop), Contempopranea (Spanish acts), Fusion/Vida (no hook), radios LoRa/RaBe/Radiofabrik/Primitive/FRO (already contacted). Big festivals (Sziget, BBK, Smukfest, Øya) are long shots; real chances are Suoni di Marca second stage, Jarocin, Sound of the Forest, Feel, venues.
 Diminishing returns: most reachable EU festival/radio emails are now used. Next lever is form submissions (list in booking/festivals_2027.md).
+
+### Replies check (10/12)
+- Live Peace (Mariann): warm yes, register a Rome event via live-peace.com form (description, date, venue, links). Nikolai replied 08/12: interested in Rome concert 21/09/2027, will fill form. TODO: form + find a Rome venue.
+- Cruïlla: forwarded to booking dept, they write only if interested.
+- Ilosaarirock: forwarded to promoter, no reply guaranteed.
+- Smukfest: polite no-commitment; rarely book unknown international acts. Dead end.
+- TRACKS / Robert Pally: only reviews physical CDs, no downloads. Closed unless we press CDs.
+- UJFP: anti-spam bounce (spamenmoins). Nikolai refused the link 07/12; pitch not delivered. Closed.
+- Auto-acks only: Cactus, Førde, OFF, ITGWO. Bounce: Music for Change (use form).

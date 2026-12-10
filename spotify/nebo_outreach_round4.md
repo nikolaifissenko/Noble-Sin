@@ -752,3 +752,4 @@ Diminishing returns: most reachable EU festival/radio emails are now used. Next 
 - TRACKS / Robert Pally: only reviews physical CDs, no downloads. Closed unless we press CDs.
 - UJFP: anti-spam bounce (spamenmoins). Nikolai refused the link 07/12; pitch not delivered. Closed.
 - Auto-acks only: Cactus, Førde, OFF, ITGWO. Bounce: Music for Change (use form).
+- 10/12: Nikolai dropped Live Peace (self-organised event, not a booking). No form, no further reply.

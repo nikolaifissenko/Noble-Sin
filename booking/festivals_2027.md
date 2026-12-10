@@ -9,7 +9,7 @@
 | Reeperbahn 2027 (Sept, Hamburg) | Opens "mid-October", check daily | reeperbahnfestival.com/en/submissions | Ukraine was 2026 Guest Country of Honour: lead with Alina + Nikolai |
 | SHARPE 2027 (Bratislava, Apr) | Call usually opens ~17/11 | Form at sharpe.sk | Prefers Ukraine-linked acts |
 | Tønder 2027 | 1/12/2026 | tf.dk form | Folk/roots, low priority |
-| World Village Festival Helsinki (29 to 30 May 2027) | 16/01/2027 | Form via maailmakylassa.fi/en/programme-call; johanna.eurakoski@fingo.fi | Free, peace programme ("Sound of Peace") |
+| World Village Festival Helsinki (29 to 30 May 2027) | **SUBMITTED 10/12/2026** (€1500 asked, results 11/02) | Form via maailmakylassa.fi/en/programme-call; johanna.eurakoski@fingo.fi | Free, peace programme ("Sound of Peace") |
 | The Great Escape 2027 (Brighton) | 15/02/2027 | greatescapefestival.com/apply-to-play | "No charge to submit" |
 | 1MNEXT, Concertone Primo Maggio Roma | ~mid Feb 2027 | Form; 1mnext@primomaggio.net | Free. TOP PRIORITY (Rome) |
 

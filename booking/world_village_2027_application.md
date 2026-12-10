@@ -1,4 +1,5 @@
 # World Village Festival 2027 (Helsinki, 29 to 30 May): cultural programme form
+> SUBMITTED 10/12/2026 by Nikolai, requested fee €1500. Results by 11/02/2027. If selected: publicity materials (title, short text, 1 to 3 images, logo) due end of March 2027.
 Form: https://gest.fi/customers/egkcjd/10902?lang=en  ·  Deadline 16/01/2027  ·  Results by 11/02/2027
 Free festival, theme UTOPIA. Performers normally cover their own costs; the "Requested fee" field is where we ask for travel.
 

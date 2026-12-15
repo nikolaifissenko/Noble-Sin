@@ -37,4 +37,4 @@ Read with MANAGEMENT_BRIEF.md (strategy) and CLAUDE.md. This file is the quick h
 - See social/ads_log.md. Test 1 (Italy, 25.98 EUR, 1 follower) failed.
 - Test 2 LIVE 14/11 to 19/11: Ads Manager, Traffic/link clicks, 15 EUR total, DE AT UK NL BE DK IE, war-footage reel (risk of EU social-issue rejection). Meta APPROVED it 14/11, so the war-footage reel passed review. On 19/11 Nikolai sends spend, clicks, cost per click, S4A new listeners by country. Rule: CPC <= 0.20 EUR keep, > 0.40 stop.
 - Next test: the clean reel (no war footage, no #antiwar caption), same audience, to compare.
-- Reel covers: social/assets/nebo/ (incl. reel_cover_antonio_valerio_nebo.jpg, 9:16).
+- Reel covers: social/assets/nebo/ (incl. reel_cover_antonio_valerio_nebo.jpg, reel_cover_promo_river.jpg [15/12, img_5840], 9:16).

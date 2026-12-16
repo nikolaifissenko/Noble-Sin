@@ -36,3 +36,17 @@ Rules: keep it universal, "every army". No named conflicts. Never use "civil war
 ## Log
 | Date sent | Curator | Type / country | Answer | Shared? |
 |---|---|---|---|---|
+
+## Final pitch (16/12, sent to all curators)
+> Hi! We're Noble Sin, a five-piece alternative rock band from Rome: a Ukrainian singer, a Russian guitarist and three Italians.
+>
+> "Nebo" means "sky" in Ukrainian. Alina wrote the lyrics in 2022. The song asks one question: what if soldiers in every army refused to fire? There are more soldiers than officers, hence the chorus line "We are an ocean against a drop of evil." It ends in English, Ukrainian and Russian, with real voice notes sent to us by friends.
+>
+> It's already on Shouts' "Selected Protest Music of 2026", in rotation on KCOU and Radio Waterloo, and was featured by FemMetal, Musiczine and Gariwo.
+>
+> Female-fronted, guitar-driven, 3:12. If it fits your playlist, we'd be grateful for the add. Thanks for listening!
+>
+> Nikolai (guitar), Noble Sin
+
+## Curators chosen (20, 44 Grooviz)
+Frode Møller, Sunnyvale, Pompey Music, Blue Orchid, hardkoreva, New Indie Music, RECOR, PMCT, Andrew X, Sound Safari, Pillar Artists, Talkish Rock-ish, Indie On Repeat, Witch In The Woods, Soulpunx, Joey Collins, Lis Wonderland, Emmanuele, Valeriya, Women Who Rock (6).

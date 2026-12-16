@@ -42,7 +42,7 @@ Rules: keep it universal, "every army". No named conflicts. Never use "civil war
 >
 > "Nebo" means "sky" in Ukrainian. Alina wrote the lyrics in 2022. The song asks one question: what if soldiers in every army refused to fire? There are more soldiers than officers, hence the chorus line "We are an ocean against a drop of evil." It ends in English, Ukrainian and Russian, with real voice notes sent to us by friends.
 >
-> It's already on Shouts' "Selected Protest Music of 2026", in rotation on KCOU and Radio Waterloo, and was featured by FemMetal, Musiczine and Gariwo.
+> It's already on Shouts' "Selected Protest Music of 2026", in rotation on KCOU college radio, and was featured by FemMetal, Musiczine and Gariwo.
 >
 > Female-fronted, guitar-driven, 3:12. If it fits your playlist, we'd be grateful for the add. Thanks for listening!
 >

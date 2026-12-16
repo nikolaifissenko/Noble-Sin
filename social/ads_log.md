@@ -43,3 +43,6 @@ Nikolai (08/11): "boosting in Italy isn't a good idea". Most press/playlist trac
 - Six "Inserzione_Group_1..." duplicate ads show 0 delivery: leftovers from setup, harmless.
 - Click rate 772/5,590 = 13.8%. Normal is 1-2%: most clicks are likely accidental taps or junk placements (Audience Network / Facebook if manual placements never got saved). Destination was HyperFollow, so each click still had to tap through to Spotify.
 - Rule half 1 (<= 0.20 EUR/click): passed on paper. Half 2 (new Spotify listeners in DE/AT/UK/NL/BE/DK/IE, 14-26/11): PENDING, Nikolai to screenshot Spotify for Artists. That half decides.
+- Spotify for Artists, Nebo, 14-26/11 (screenshots 16/12): 44 streams, 39 listeners, DOWN 66% vs the previous period (129). Country list (last 28 days, not the ad window): Italy 32, US 5, Germany 3, France 2, Netherlands 2. Other ad countries absent. Release Radar 8 streams.
+- VERDICT test 2: FAILED. 772 "clicks" -> at most a handful of streams in the target countries. Clicks were junk.
+- DECISION per the agreed rule: stop paid ads. Total spent on ads: 42.18 EUR (27.31 + 14.87). Budget goes to organic + press + playlist pitching. Only exception kept: Rome micro boost (~5 EUR) before a gig, to fill the venue.

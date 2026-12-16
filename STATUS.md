@@ -1,4 +1,10 @@
-# Noble Sin: live status (updated 30/11/2026)
+# Noble Sin: live status (updated 16/12/2026)
+
+## 16/12 update
+- Paid ads STOPPED (tests 1+2 failed, 42.18 EUR total, see social/ads_log.md). Money moves to Groover: spotify/groover_nebo.md.
+- Nikolai answered the waiting replies (8L list) himself.
+- Single 2 = "Heaven", release March 2027 (exact date TBD). Pitch on Groover in Feb (unreleased OK) + Spotify editorial 4 weeks before.
+- Bookings in process (Nikolai). Zoobar reels: Nikolai doing them.
 
 Read with MANAGEMENT_BRIEF.md (strategy) and CLAUDE.md. This file is the quick handoff for a new session.
 

@@ -1,0 +1,38 @@
+# Groover campaign: Nebo (prepared 16/12/2026)
+
+Decision: Nikolai, 16/12. The €42 of failed ad money moves to Groover. This replaces "no Groover" in `releases/zero_budget_playbook.md` (that rule was set for a zero budget, and Nikolai now chooses to spend).
+
+## Why Nebo now, not only Heaven
+- Heaven comes out in March 2027. Waiting means 4+ months with nothing pushed.
+- A small Nebo round gives Nebo a second life and shows us which curators actually share us. In March, the Heaven pitch goes only to them.
+- Groover also accepts unreleased tracks, so Heaven can be pitched in February, before its release.
+
+## Budget and rules
+- About €40 = roughly 18 to 20 curators (~€2 each, paid in Grooviz). Check the current price in the app before buying.
+- Curators must answer within 7 days or the credit comes back.
+- Send before about 20/12 or after 06/01: over the holidays curators answer late and playlists stall.
+- Measure after 14 days: shares/adds on Groover, then Spotify for Artists streams and countries for Nebo. Rule: if fewer than 3 real shares (playlist, radio or article), don't use Groover for Heaven.
+
+## Which curators to pick (filters in the app)
+- Genres: Alternative rock, Post-punk, Indie rock. Add "Engaged / Protest" if Groover offers it.
+- Types, by priority: (1) Spotify playlists and web radios, (2) webzines and blogs with an international audience, (3) labels and booking only if they cover festivals in Europe.
+- Check each profile: share rate shown ideally above ~15%, has shared rock in the last months, not only Italian-language playlists.
+- Prefer: Germany, UK, France, Belgium, Netherlands, Ukraine/Eastern Europe, and curators about anti-war, protest or human-rights music.
+- Avoid: giant generic "Rock hits" playlists with passive listeners (they lower the save rate), and pure metal or pop.
+
+## Track sheet (copy into Groover)
+- Artist: Noble Sin · Track: Nebo · Released 23/10/2026 · 3:12 · 145 BPM · no explicit lyrics
+- Spotify: https://open.spotify.com/album/38aJm1yeeMOXotxTUkaTAe
+- Languages: English, Ukrainian, Russian
+- Similar artists (Nikolai to adjust): Wolf Alice, Paramore, Evanescence, Foo Fighters
+- Short description:
+  > Noble Sin is a five-piece alternative rock band from Rome: a Ukrainian singer, a Russian guitarist and three Italians. "Nebo" means "sky" in Ukrainian. Alina wrote the lyrics in 2022. The song asks what would happen if soldiers in every army refused to fire: "We are an ocean against a drop of evil." It ends in English, Ukrainian and Russian, with real voice notes from friends.
+
+## Message to each curator (personalise the first line)
+> Hi [name], I saw you shared [artist/track they shared] recently, so I think "Nebo" fits your [playlist/show]. We're Noble Sin from Rome: a Ukrainian singer, a Russian guitarist and three Italians. "Nebo" (Ukrainian for "sky") is about soldiers in every army refusing to fire. It's already on "Selected Protest Music of 2026" and was featured by FemMetal and Musiczine. Thanks for listening! Nikolai (guitar)
+
+Rules: keep it universal, "every army". No named conflicts. Never use "civil war" (see `press/band_story.md`).
+
+## Log
+| Date sent | Curator | Type / country | Answer | Shared? |
+|---|---|---|---|---|

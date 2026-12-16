@@ -37,3 +37,9 @@ Nikolai (08/11): "boosting in Italy isn't a good idea". Most press/playlist trac
 - Lifetime: 956 results (profile visits) at 0.0286 EUR, reach 10,885, impressions 11,825, spent 27.31 EUR (1.33 EUR billed after the 08/11 stop: delivery lag, normal).
 - Verdict unchanged: ~1 follower for 27 EUR. Cheap taps, no follows.
 - Still missing: "Nebo test EU" (ID 120252504393210371) results: link clicks, cost per click, and Spotify for Artists listeners in DE/AT/UK/NL/BE/DK/IE for 14-26/11.
+
+## Test 2 result ("Nebo test EU", lifetime report, screenshot 16/12/2026)
+- It DID run (war-footage reel, not rejected). Spent 14.87 EUR, 772 results (link clicks) at 0.0193 EUR, reach 4,642, impressions 5,590.
+- Six "Inserzione_Group_1..." duplicate ads show 0 delivery: leftovers from setup, harmless.
+- Click rate 772/5,590 = 13.8%. Normal is 1-2%: most clicks are likely accidental taps or junk placements (Audience Network / Facebook if manual placements never got saved). Destination was HyperFollow, so each click still had to tap through to Spotify.
+- Rule half 1 (<= 0.20 EUR/click): passed on paper. Half 2 (new Spotify listeners in DE/AT/UK/NL/BE/DK/IE, 14-26/11): PENDING, Nikolai to screenshot Spotify for Artists. That half decides.

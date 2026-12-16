@@ -50,3 +50,7 @@ Rules: keep it universal, "every army". No named conflicts. Never use "civil war
 
 ## Curators chosen (20, 44 Grooviz)
 Frode Møller, Sunnyvale, Pompey Music, Blue Orchid, hardkoreva, New Indie Music, RECOR, PMCT, Andrew X, Sound Safari, Pillar Artists, Talkish Rock-ish, Indie On Repeat, Witch In The Woods, Soulpunx, Joey Collins, Lis Wonderland, Emmanuele, Valeriya, Women Who Rock (6).
+
+## SENT 16/12/2026 ~04:10
+- 14 curators, 32 Grooviz (not the full 20). Track source shown as "Noble Sin - Topic" (YouTube auto-channel), check that the Spotify link is attached too.
+- Answers due by 23/12 (no answer = credits refunded). Evaluate on 30/12: rule = 3+ real shares (playlist add/radio/article) or no Groover for Heaven.

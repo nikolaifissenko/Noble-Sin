@@ -1,4 +1,5 @@
 # HEAVEN: SHOOT PLAN
+> **ON HOLD (Nikolai, 22/12/2026).** 6 January is dropped; every date below is void until a new one is set. Mood board only for now.
 Concept: `releases/heaven_concept.md`. Flood approved by Nikolai 22/12/2026. Costs below are estimates, not quotes.
 
 ## Date

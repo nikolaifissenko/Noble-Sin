@@ -33,6 +33,9 @@ Colour: aged drugstore print, green in the shadows, pale skin, deep green-black 
 Mood: elegant, still, tense, beautiful and slightly wrong. Styled like a fashion story, but it looks like a real, unposed print found in a family album. Not digital, not retouched, not an advertisement. Horizontal 3:2. Exactly five people, correct hands. The only text in the picture is the word TOXIC on the bottle.
 ```
 
+Sad centre version, sent as a reply (swap "the woman" for each member in turn):
+- `Keep everything the same, but change the expressions. The woman sits exactly in the centre with a tired, miserable, empty face, staring down at nothing. The four men around her are all beaming, huge happy smiles, leaning in and touching her, and none of them notices. Nobody looks at the camera. The TOXIC bottle stands on the cloth in front of her, smaller in the picture.`
+
 Fixes, sent as a reply:
 - `Keep everything the same, but nobody looks at the camera.`
 - `Keep everything the same, but the label must read exactly: TOXIC`

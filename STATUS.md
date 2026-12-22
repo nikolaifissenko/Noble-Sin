@@ -1,7 +1,7 @@
 # Noble Sin: live status (updated 22/12/2026)
 
 ## 22/12 update
-- Heaven visual concept: band as a fake-happy family in a 1990s garden photo, Banana Republic/polo clothes, NO Christmas theme. See releases/heaven_concept.md (mood board link) and releases/heaven_lyrics.md. Shoot ON HOLD, no date; releases/heaven_shoot_plan.md is outdated (Christmas version).
+- Heaven visual concept: a 1990s cereal box, brand name HEAVEN, band as the perfect family at breakfast. See releases/heaven_concept.md, releases/heaven_mockup_prompt.md, releases/heaven_lyrics.md. Shoot ON HOLD, no date; releases/heaven_shoot_plan.md is outdated.
 
 ## 16/12 update
 - Paid ads STOPPED (tests 1+2 failed, 42.18 EUR total, see social/ads_log.md). Money moves to Groover: spotify/groover_nebo.md.

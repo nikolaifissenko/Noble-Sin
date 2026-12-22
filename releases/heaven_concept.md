@@ -6,7 +6,7 @@ Mood board: https://claude.ai/artifact/UXnx6AyFcCNkzyne44t95P · Mockup prompt: 
 **Style (Nikolai):** more editorial, but as if taken with a wind-on analogue camera. Proposed: staged and asymmetrical, few smiles, empty space, carton small. See the prompt.
 **Clothes (proposed), 1990s American catalogue:** Alina red floral dress; father sage shirt and khakis; favourite son coral polo; other son striped polo; uncle plaid shirt.
 **Candid (Nikolai):** nobody looks at the camera.
-**Old POISON carton, replaced:** `heaven_props/poison_carton_A4.pdf`, 2 copies per carton, wraps an empty 1-litre carton of 95 x 65 x 200 mm; sizes at the top of `poison_carton.py`.
+**Bottle label:** `heaven_props/toxic_bottle_label_A4.pdf`, one sheet per bottle, for a straight-sided bottle 265 mm around; sizes in `toxic_label.py`.
 **Suggested limits:** no skulls or second joke; glasses raised but nobody shown drinking (group poisoning can read as suicide, and the lyrics have a noose line).
 **Keep off P!nk's "Family Portrait":** the reference still looks like her video. Borrow the colour, not the kitchen, cereal bowls or TV static.
 **Rights:** the board's photos and the still are internal reference only. Never post them.

@@ -45,7 +45,7 @@ Fixes, sent as a reply:
 
 # EARLIER: picnic, advert style
 For an image generator that accepts photos (Gemini, ChatGPT). Attach `booking/focus_wales_images/noblesin_square_2000x2000.jpg` plus one clear close-up per person. Get each member's OK before uploading. Internal mockups only, not the final cover.
-The carton is left blank on purpose; add the label afterwards from `heaven_props/poison_carton_A4.pdf`.
+(This version used a blank carton. The POISON carton file was replaced by the TOXIC bottle label.)
 
 ```text
 Create a photo of a perfect happy family having a picnic, using the five people in the attached photos. Keep each person clearly recognisable: same face, hair colour, age and build. Clean skin, no dirt.

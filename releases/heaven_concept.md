@@ -10,3 +10,9 @@ Mood board: https://claude.ai/artifact/UXnx6AyFcCNkzyne44t95P · Mockup prompt: 
 **Rights:** the board's photos are internal reference only. Never post them.
 **Shoot:** on hold, no date.
 **Dropped the same day:** Christmas card, satin studio portrait, garden photo.
+
+## Option B (22/12/2026, Fratella): picnic in the park. NOT YET DECIDED
+Family on a blanket on the grass, food everywhere, everyone enjoying it. One very subtle wrong detail: the juice carton says POISON. They pour it for each other with big smiles.
+- Recommended over the breakfast table: P!nk's "Family Portrait" video appears to have a very similar happy-family breakfast with cereal bowls (still sent by Nikolai).
+- Suggested: carton reads as ordinary juice, no skulls; glasses raised, nobody shown drinking (a group knowingly drinking poison can read as suicide, and the lyrics have a noose line).
+- Printable carton: `heaven_props/poison_carton_A4.pdf` (2 copies per carton; sizes at the top of `poison_carton.py`).

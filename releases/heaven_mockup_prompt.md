@@ -1,20 +1,22 @@
 # HEAVEN: MOCKUP PROMPT (picnic, editorial, current)
-Attach `booking/focus_wales_images/noblesin_square_2000x2000.jpg` plus one clear close-up per person, with each member's OK. Internal mockups only. Carton stays blank; label added afterwards from `heaven_props/poison_carton_A4.pdf`.
+Attach `booking/focus_wales_images/noblesin_square_2000x2000.jpg` plus one clear close-up per person, with each member's OK. Internal mockups only. Candid, nobody looks at the camera. Bottle label says TOXIC (replaces the POISON carton).
 References to look up: Tina Barney (wealthy families, staged), Larry Sultan "Pictures from Home", Slim Aarons (lawns, leisure).
 
 ```text
-Fashion editorial photograph for a magazine story about a wealthy, unhappy family, using the five people in the attached photos. Keep each person clearly recognisable: same face, hair colour, age and build. Clean skin, no dirt.
+Candid photograph with a fashion editorial feel: a wealthy, unhappy family at a picnic, caught in the middle of a moment, using the five people in the attached photos. Keep each person clearly recognisable: same face, hair colour, age and build. Clean skin, no dirt.
 
-Scene: a formal picnic on a large, perfectly cut lawn, dark trees far behind. The family is staged like a painting on a red and white checked cloth, in one asymmetrical group, at different heights, bodies overlapping. Lots of empty lawn and pale sky around them.
+Nobody looks at the camera. Nobody knows they are being photographed. No posing.
 
-- The woman sits upright just off centre, looking straight into the camera with a small, fixed, polite smile. Without looking, she pours orange juice into the glass of the man beside her, filled right to the brim.
-- Man 1 stands behind her, one hand resting heavily on her shoulder, wide perfect smile.
-- Man 2 lies on his side in front, propped on one elbow, glass raised, laughing at nothing.
-- Man 3 sits close against her, holding out his glass, watching the juice, not smiling.
-- Man 4 sits at the edge, turned slightly away, glass in hand, smiling at someone outside the picture.
+Scene: a large, perfectly cut lawn, dark trees far behind, a red and white checked cloth on the grass. The five sit in a loose, uneven group, at different heights, some bodies overlapping. The photo is taken from a few metres away, slightly off to one side, with a blurred bit of grass or shoulder at the edge of the frame. Lots of empty lawn and pale sky.
+
+- The woman kneels just off centre, looking down at the glass she is filling with orange juice, with a small, fixed smile. The glass is already full to the brim.
+- Man 1 leans over her from behind, one hand heavy on her shoulder, laughing towards man 2.
+- Man 2 lies on his side, propped on one elbow, head thrown back in the middle of a laugh, glass in hand.
+- Man 3 holds out his glass and watches the juice, not smiling.
+- Man 4 sits at the edge, turned away, looking at something outside the picture.
 Nobody is drinking.
 
-The juice carton is in her hand, front side to the camera, small in the frame, plain yellow with a green top and no text.
+The juice is in a glass bottle in the woman's hand, label facing the camera and easy to read. It is an ordinary, cheerful 1990s orange juice label: yellow, a drawing of an orange, and one word in big, rounded red letters: "TOXIC". No skull, no warning symbol.
 
 Styling: 1990s old-money catalogue, precisely tailored and pressed.
 - woman: red silk dress with small flowers, hair in a tight chignon, pearl earrings, bare feet
@@ -28,10 +30,12 @@ Still life: few objects, carefully placed. Blue and white china, one cut waterme
 Camera: a cheap 1990s wind-on 35mm compact camera with a plastic lens and consumer colour film. Slightly soft focus, softer at the edges, visible grain, dark corners, horizon a little crooked, one small orange light leak at the edge of the frame. Full figures in frame, taken from standing height.
 Light: hard late-morning sun from behind, small harsh built-in flash on the faces, sky almost white.
 Colour: aged drugstore print, green in the shadows, pale skin, deep green-black trees. Red and yellow are the only strong colours.
-Mood: elegant, still, tense, beautiful and slightly wrong. The people are posed like a fashion story, but the photo looks like a real print found in a family album. Not digital, not retouched, not an advertisement. Horizontal 3:2. Exactly five people, correct hands. No text, no logos.
+Mood: elegant, still, tense, beautiful and slightly wrong. Styled like a fashion story, but it looks like a real, unposed print found in a family album. Not digital, not retouched, not an advertisement. Horizontal 3:2. Exactly five people, correct hands. The only text in the picture is the word TOXIC on the bottle.
 ```
 
 Fixes, sent as a reply:
+- `Keep everything the same, but nobody looks at the camera.`
+- `Keep everything the same, but the label must read exactly: TOXIC`
 - `Keep everything the same, but it looks too digital. More grain, softer focus, harsher flash, faded print colours.`
 - `Keep everything the same, but less smiling. Only two people smile.`
 - `Keep everything the same, but step the camera back and leave more empty lawn and sky.`

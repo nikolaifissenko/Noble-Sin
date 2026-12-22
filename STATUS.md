@@ -1,4 +1,7 @@
-# Noble Sin: live status (updated 16/12/2026)
+# Noble Sin: live status (updated 22/12/2026)
+
+## 22/12 update
+- Heaven visual concept: band as a fake-happy family on a Christmas card. See releases/heaven_concept.md (mood board link) and releases/heaven_lyrics.md.
 
 ## 16/12 update
 - Paid ads STOPPED (tests 1+2 failed, 42.18 EUR total, see social/ads_log.md). Money moves to Groover: spotify/groover_nebo.md.

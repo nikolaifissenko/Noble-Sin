@@ -1,7 +1,7 @@
 # Noble Sin: live status (updated 22/12/2026)
 
 ## 22/12 update
-- Heaven visual concept: band as a fake-happy family on a Christmas card. See releases/heaven_concept.md (mood board link) and releases/heaven_lyrics.md. Flood approved. Shoot ON HOLD, no date (Nikolai 22/12); draft plan: releases/heaven_shoot_plan.md.
+- Heaven visual concept: band as a fake-happy family in a 1970s-80s studio portrait, NO Christmas theme. See releases/heaven_concept.md (mood board link) and releases/heaven_lyrics.md. Shoot ON HOLD, no date; releases/heaven_shoot_plan.md is outdated (Christmas version).
 
 ## 16/12 update
 - Paid ads STOPPED (tests 1+2 failed, 42.18 EUR total, see social/ads_log.md). Money moves to Groover: spotify/groover_nebo.md.

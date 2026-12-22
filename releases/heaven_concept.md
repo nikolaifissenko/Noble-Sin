@@ -1,18 +1,12 @@
 # HEAVEN: VISUAL CONCEPT
 Mood board: https://claude.ai/artifact/UXnx6AyFcCNkzyne44t95P · Mockup prompt: `heaven_mockup_prompt.md`
 
-**Direction (22/12/2026, Fratella's idea, approved by Nikolai):** the cover is the front of a 1990s cereal box. Brand name HEAVEN. The five band members are the perfect American family at breakfast.
-**Clothes:** Banana Republic catalogue and polo, 1990s.
-**Proposed:** one thing wrong only, the milk overflows and runs off the table while everyone smiles. Back of the box: nutrition facts and ingredients. Video: a cereal TV advert where nobody says cut.
-**Reference, do not copy:** P!nk, "Family Portrait" (broken family photo, TV static, cereal bowls). Keep static, scratched lettering, black background and posed studio portrait off our cover.
-**Keep out:** real cereal brands and mascots, Christmas, the noose line, blood, clouds/halos/flames.
-**Brand guide:** loud colour breaks it on purpose, for this single only.
-**Rights:** the board's photos are internal reference only. Never post them.
+**Direction (22/12/2026, Fratella's idea, chosen by Nikolai):** a family picnic. The five band members on a checked blanket in the park, enormous smiles, pouring juice for each other. One very subtle wrong detail: the carton says POISON.
+**Colour and mood (Nikolai's reference still):** backlit, glowing, burnt-out sky, green in the shadows, pale skin, only red and yellow loud. Palette: 912E17, C86C53, 718B7E, A7BFBD, DEECE6, 1B2013.
+**Clothes (proposed), 1990s American catalogue:** Alina red floral dress; father sage shirt and khakis; favourite son coral polo; other son striped polo; uncle plaid shirt.
+**Carton:** `heaven_props/poison_carton_A4.pdf`, 2 copies per carton, wraps an empty 1-litre carton of 95 x 65 x 200 mm; sizes at the top of `poison_carton.py`.
+**Suggested limits:** no skulls or second joke; glasses raised but nobody shown drinking (group poisoning can read as suicide, and the lyrics have a noose line).
+**Keep off P!nk's "Family Portrait":** the reference still looks like her video. Borrow the colour, not the kitchen, cereal bowls or TV static.
+**Rights:** the board's photos and the still are internal reference only. Never post them.
 **Shoot:** on hold, no date.
-**Dropped the same day:** Christmas card, satin studio portrait, garden photo.
-
-## Option B (22/12/2026, Fratella): picnic in the park. NOT YET DECIDED
-Family on a blanket on the grass, food everywhere, everyone enjoying it. One very subtle wrong detail: the juice carton says POISON. They pour it for each other with big smiles.
-- Recommended over the breakfast table: P!nk's "Family Portrait" video appears to have a very similar happy-family breakfast with cereal bowls (still sent by Nikolai).
-- Suggested: carton reads as ordinary juice, no skulls; glasses raised, nobody shown drinking (a group knowingly drinking poison can read as suicide, and the lyrics have a noose line).
-- Printable carton: `heaven_props/poison_carton_A4.pdf` (2 copies per carton; sizes at the top of `poison_carton.py`).
+**Dropped the same day:** Christmas card, satin studio portrait, garden photo, cereal box breakfast.

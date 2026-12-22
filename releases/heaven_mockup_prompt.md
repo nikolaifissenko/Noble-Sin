@@ -1,4 +1,44 @@
-# HEAVEN: MOCKUP PROMPT (picnic, current)
+# HEAVEN: MOCKUP PROMPT (picnic, editorial, current)
+Attach `booking/focus_wales_images/noblesin_square_2000x2000.jpg` plus one clear close-up per person, with each member's OK. Internal mockups only. Carton stays blank; label added afterwards from `heaven_props/poison_carton_A4.pdf`.
+References to look up: Tina Barney (wealthy families, staged), Larry Sultan "Pictures from Home", Slim Aarons (lawns, leisure).
+
+```text
+Fashion editorial photograph for a magazine story about a wealthy, unhappy family, using the five people in the attached photos. Keep each person clearly recognisable: same face, hair colour, age and build. Clean skin, no dirt.
+
+Scene: a formal picnic on a large, perfectly cut lawn, dark trees far behind. The family is staged like a painting on a red and white checked cloth, in one asymmetrical group, at different heights, bodies overlapping. Lots of empty lawn and pale sky around them.
+
+- The woman sits upright just off centre, looking straight into the camera with a small, fixed, polite smile. Without looking, she pours orange juice into the glass of the man beside her, filled right to the brim.
+- Man 1 stands behind her, one hand resting heavily on her shoulder, wide perfect smile.
+- Man 2 lies on his side in front, propped on one elbow, glass raised, laughing at nothing.
+- Man 3 sits close against her, holding out his glass, watching the juice, not smiling.
+- Man 4 sits at the edge, turned slightly away, glass in hand, smiling at someone outside the picture.
+Nobody is drinking.
+
+The juice carton is in her hand, front side to the camera, small in the frame, plain yellow with a green top and no text.
+
+Styling: 1990s old-money catalogue, precisely tailored and pressed.
+- woman: red silk dress with small flowers, hair in a tight chignon, pearl earrings, bare feet
+- man 1: sage green shirt, cream pleated trousers, leather belt
+- man 2: coral knitted polo, stone trousers, loafers without socks
+- man 3: grey and red striped knit polo, cream shorts
+- man 4: blue and green plaid shirt buttoned to the top, khaki trousers
+
+Still life: few objects, carefully placed. Blue and white china, one cut watermelon, a silver knife, a white cake with one slice missing.
+
+Camera: medium format film, 80mm lens, eye level, full figures in frame, everything sharp, fine grain.
+Light: hard late-morning sun from behind, direct flash on the faces, sky almost white.
+Colour: cross-processed, green in the shadows, pale skin, deep green-black trees. Red and yellow are the only strong colours.
+Mood: elegant, still, tense, beautiful and slightly wrong. Not an advertisement, not a snapshot. Vertical 4:5. Exactly five people, correct hands. No text, no logos.
+```
+
+Fixes, sent as a reply:
+- `Keep everything the same, but less smiling. Only two people smile.`
+- `Keep everything the same, but step the camera back and leave more empty lawn and sky.`
+- `Keep everything the same, but fix the face of the man on the left to match this photo.` (attach close-up)
+
+---
+
+# EARLIER: picnic, advert style
 For an image generator that accepts photos (Gemini, ChatGPT). Attach `booking/focus_wales_images/noblesin_square_2000x2000.jpg` plus one clear close-up per person. Get each member's OK before uploading. Internal mockups only, not the final cover.
 The carton is left blank on purpose; add the label afterwards from `heaven_props/poison_carton_A4.pdf`.
 

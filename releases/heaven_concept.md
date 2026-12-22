@@ -9,7 +9,7 @@ Mood board: https://claude.ai/artifact/UXnx6AyFcCNkzyne44t95P · Mockup prompt: 
 **Bottle label:** `heaven_props/toxic_bottle_label_A4.pdf`, one sheet per bottle, for a straight-sided bottle 265 mm around; sizes in `toxic_label.py`.
 **Suggested limits:** no skulls or second joke; glasses raised but nobody shown drinking (group poisoning can read as suicide, and the lyrics have a noose line).
 **Keep off P!nk's "Family Portrait":** the reference still looks like her video. Borrow the colour, not the kitchen, cereal bowls or TV static.
-**Band idea (Orient, 22/12, Fratella likes it, added to the board by Nikolai):** the person in the centre has a miserable face, everyone else beams. Rotate who sits in the centre, one version per member. Proposed: Alina on the official cover, the other four as posts/posters; TOXIC stays as a small detail.
+**Band idea (Orient, 22/12, Fratella likes it, added to the board by Nikolai):** the person in the centre has a miserable face, everyone else beams. Rotate who sits in the centre, one version per member. **Decided by Nikolai: Alina is the sad centre on the official cover.** Proposed: the other four as posts/posters; TOXIC stays as a small detail.
 **Also compare:** Evanescence, probably "Everybody's Fool" (fake adverts, fake smiles); Orient is looking for the exact video.
 **Rights:** the board's photos and the still are internal reference only. Never post them.
 **Shoot:** on hold, no date.

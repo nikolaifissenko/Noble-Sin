@@ -1,7 +1,7 @@
 # Noble Sin: live status (updated 22/12/2026)
 
 ## 22/12 update
-- Heaven visual concept: a perfect family picnic, juice bottle says TOXIC, candid 35mm look. See releases/heaven_concept.md, releases/heaven_mockup_prompt.md, releases/heaven_lyrics.md. Shoot ON HOLD, no date; releases/heaven_shoot_plan.md is outdated.
+- Heaven visual concept: a perfect family picnic, Alina miserable in the centre, the other four beaming, juice bottle says TOXIC, candid 35mm look. See releases/heaven_concept.md, releases/heaven_mockup_prompt.md, releases/heaven_lyrics.md. Shoot ON HOLD, no date; releases/heaven_shoot_plan.md is outdated.
 
 ## 16/12 update
 - Paid ads STOPPED (tests 1+2 failed, 42.18 EUR total, see social/ads_log.md). Money moves to Groover: spotify/groover_nebo.md.

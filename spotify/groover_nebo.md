@@ -62,9 +62,9 @@ Frode Møller, Sunnyvale, Pompey Music, Blue Orchid, hardkoreva, New Indie Music
 | New Indie Music (NL) | Feedback only (no share shown) |
 | Indie On Repeat (NL) | Feedback only ("upbeat energy is really nice...") |
 | Soulpunx (DE) | Feedback only |
-| Andrew X (UK) | Feedback only ("really enjoyed...") |
+| Andrew X (UK) | Declined: liked the guitars, bass and drums ("dynamic, slightly eerie, anxious"), but his playlist wants very sad/melancholic or fast/unpredictable songs |
 | 2 more | Answered, names not in the email digest: check dashboard |
 | 2 | Expired, 4 Grooviz refunded (22/12) |
 | 2 | Still pending |
 - Score so far: 1 share out of 3 needed. Full feedback texts only in the Groover dashboard (emails truncate them).
-- To upload for Pillar: cover social/assets/nebo/cover_out_now_3000.jpg (check it's the official artwork), photos press/noblesin_nebo_press_river.jpg + bridge_gazometro, press release press/nebo_press_release_EN.md.
+- To upload for Pillar: cover releases/nebo/artwork/NEBO_cover_DISTROKID_3000.jpg (official), photos press/noblesin_nebo_press_river.jpg + bridge_gazometro, press release press/nebo_press_release_EN.md.

@@ -70,3 +70,11 @@ Frode Møller, Sunnyvale, Pompey Music, Blue Orchid, hardkoreva, New Indie Music
 - To upload for Pillar: cover releases/nebo/artwork/NEBO_cover_DISTROKID_3000.jpg (official), photos press/noblesin_nebo_press_river.jpg + bridge_gazometro, press release press/nebo_press_release_EN.md.
 - 23/12: Nikolai uploaded cover + press release PDF + photos for Pillar Artists. Pillar shared contact: Jay Landman, jaylandmanmusic@gmail.com. Thank-you email SENT 23/12 (asked which playlist; offered Heaven pre-release for March 2027). Add Jay to the Heaven pitch list.
 - 23/12: ✅ SHARE #2: Women Who Rock, Unapologetically (contact womenwhorock@groover.co, Groover relay). Files uploaded by Nikolai. Thank-you email SENT 23/12 (asked for IG handle to tag; offered Heaven pre-release). Score: 2 shares of 3 needed.
+
+## Full feedback (23/12) and VERDICT
+- ✅ Women Who Rock: added to playlist. Note: spoken-word middle section breaks momentum; distorted guitars need more definition in the mix.
+- ✅ Pillar Artists: will write a blog article.
+- ✅ Blue Orchid: added to "All Against the Wall" Spotify playlist (1+ month).
+- ❌ Andrew X: mood (wants very sad or very fast). ❌ New Indie Music + Indie On Repeat: lyrics/atmosphere too dark. ❌ Valeriya: too fast for her playlist. ❌ hardkoreva: mood. ❌ Emmanuele: not vintage post-punk/darkwave (our targeting error). ❌ Soulpunx: loved instruments/production, vocal melodies didn't land for them. ❌ one curator (unnamed): good, but sounds 2007-2010, not modern enough.
+- Consensus: guitars, drums, energy, production praised by almost all; vocals praised by most. Declines are mostly fit (too dark / wrong genre), not quality.
+- VERDICT: 3 shares = rule passed. Groover YES for Heaven (Feb 2027). Lesson for targeting: skip "happy/bright" indie playlists and pure darkwave; aim at alt-rock/alt-metal, female-fronted, protest/engaged.

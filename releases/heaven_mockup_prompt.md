@@ -40,3 +40,24 @@ Fixes, sent as a reply:
 - `Keep everything the same, but the label must read exactly: TOXIC`
 
 Other four versions (posts, posters): `Keep everything the same, but swap seats: the man in the attached close-up is now the sad one in the centre, and the woman smiles with the others.`
+
+---
+
+# GEMINI VERSION (single prompt, square)
+Upload order: group photo, Alina's close-up, the four men's close-ups, TOXIC label screenshot (7 images).
+
+```text
+Using the attached photos, create one new photograph. Image 1 shows the whole group. Image 2 is the woman. Images 3, 4, 5 and 6 are the four men. Image 7 is a bottle label. Keep every face exactly as in the photos: same features, hair colour, age and build. Clean skin, no dirt.
+
+A candid photo of a rich family having a picnic on a large, perfect lawn, dark trees far behind. They sit close together on a red and white checked cloth, bodies overlapping. Nobody looks at the camera.
+
+The woman sits in the exact centre with a tired, empty, miserable face, staring down at nothing, hands in her lap. No tears, no pout. The four men around her are having the best day of their lives, with huge open smiles, and none of them notices her. The man from image 3 leans over her from behind, a hand on her shoulder, laughing. The man from image 4 lies on his side in front, laughing with his head back. The man from image 5 is pressed against her side, raising a glass of orange juice. The man from image 6 is on her other side, holding out his glass. Nobody is drinking.
+
+1990s old-money clothes. The woman: red silk dress with small flowers, hair in a tight bun, pearl earrings. Image 3: sage green shirt, cream trousers. Image 4: coral polo, stone trousers. Image 5: grey and red striped polo, cream shorts. Image 6: blue and green plaid shirt, khakis.
+
+On the cloth: blue and white china, a cut watermelon, a white cake with one slice missing. In front of the woman stands one glass bottle of orange juice with the label from image 7 wrapped around it, facing the camera. The label must read exactly "TOXIC".
+
+It looks like a real print from a cheap 1990s wind-on 35mm camera with built-in flash: slightly soft focus, visible grain, dark corners, slightly crooked horizon, harsh flash on the faces, sky almost white. Faded colours, green in the shadows, pale skin. Only red and yellow stay strong. Elegant, tense, slightly wrong.
+
+Square image, 1:1. Exactly five people, correct hands. No text except on the bottle label.
+```

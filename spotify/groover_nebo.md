@@ -54,3 +54,17 @@ Frode Møller, Sunnyvale, Pompey Music, Blue Orchid, hardkoreva, New Indie Music
 ## SENT 16/12/2026 ~04:10
 - 14 curators, 32 Grooviz (not the full 20). Track source shown as "Noble Sin - Topic" (YouTube auto-channel), check that the Spotify link is attached too.
 - Answers due by 23/12 (no answer = credits refunded). Evaluate on 30/12: rule = 3+ real shares (playlist add/radio/article) or no Groover for Heaven.
+
+## Results check 23/12/2026 (Gmail, Groover emails)
+| Curator | Result |
+|---|---|
+| Pillar Artists (UK) | ✅ PROMISE TO SHARE ("powerful singing and strong guitars"). Needs the release cover uploaded in the Groover dashboard; optional HD photos + press release |
+| New Indie Music (NL) | Feedback only (no share shown) |
+| Indie On Repeat (NL) | Feedback only ("upbeat energy is really nice...") |
+| Soulpunx (DE) | Feedback only |
+| Andrew X (UK) | Feedback only ("really enjoyed...") |
+| 2 more | Answered, names not in the email digest: check dashboard |
+| 2 | Expired, 4 Grooviz refunded (22/12) |
+| 2 | Still pending |
+- Score so far: 1 share out of 3 needed. Full feedback texts only in the Groover dashboard (emails truncate them).
+- To upload for Pillar: cover social/assets/nebo/cover_out_now_3000.jpg (check it's the official artwork), photos press/noblesin_nebo_press_river.jpg + bridge_gazometro, press release press/nebo_press_release_EN.md.
